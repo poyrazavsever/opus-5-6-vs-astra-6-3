@@ -8,7 +8,7 @@ Promptların hepsi, ikisinin çıkardığı işler ve sonuçlar bu repoda.
 
 ## Sonuç
 
-Puanları kör verdim. Ekranda yalnız A ve B yazıyordu, hangisinin kim olduğunu o turun puanını verdikten sonra öğrendim.
+Puanları kör verdim. Ekranda yalnız A ve B yazıyordu, hangisinin kim olduğunu beş işin de puanını verdikten sonra öğrendim.
 
 | İş | Opus 5.6 | Astra 6.3 |
 |---|:---:|:---:|
