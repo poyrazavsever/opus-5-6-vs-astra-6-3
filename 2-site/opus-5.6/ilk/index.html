@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="tr" data-cesit="original">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>KUZEY | Kutuda soğuk demleme kahve</title>
+  <meta name="description" content="KUZEY soğuk demleme kahve. Original, Vanilya ve Bitter. 355 ml kutu." />
+  <meta name="theme-color" content="#8fc4b7" />
+  <link rel="icon" href="./logo.svg" type="image/svg+xml" />
+  <link rel="preload" as="image" href="./kutu/original/00.webp" fetchpriority="high" />
+  <script type="module" crossorigin src="./assets/index-C5O6XDPH.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CLQfnMSw.css">
+</head>
+<body>
+  <a class="atla" href="#cesitler">Çeşitlere geç</a>
+  <header class="ust">
+    <a class="marka" href="#" aria-label="KUZEY, sayfa başı">
+      <svg viewBox="0 0 40 22" aria-hidden="true"><path d="M0 22 9 10l3 2.6L20 0l8.5 11 3-3L40 22Z"/></svg>
+      KUZEY
+    </a>
+    <button class="sepet-ac" type="button" aria-haspopup="dialog">Sepet <span class="adet" data-adet>0</span></button>
+  </header>
+
+  <main>
+    <section class="acilis" aria-label="Tanıtım">
+      <div class="sahne">
+        <div class="kutu" role="img" aria-label="KUZEY Original kutusu">
+          <img class="kutu-ilk" src="./kutu/original/00.webp" width="431" height="860" alt="" fetchpriority="high" />
+          <canvas width="431" height="860"></canvas>
+        </div>
+        <div class="soz acik" data-soz>
+          <h1>Kahvenin kuzey yüzü.</h1>
+          <div class="yan">
+            <p>Soğuk demleme kahve, 355 ml kutuda. Üç çeşit: Original, Vanilya, Bitter.</p>
+            <a class="dugme" href="#cesitler">Çeşidini seç</a>
+          </div>
+        </div>
+        <div class="soz" data-soz>
+          <h2>Isı yok. Acele de yok.</h2>
+          <div class="yan"><p>Kahveyi kaynar suyla değil, soğuk suyla demliyoruz. Tadını sıcaklık değil, zaman çıkarıyor.</p></div>
+        </div>
+        <div class="soz" data-soz>
+          <h2>Dolaptan al, aç, iç.</h2>
+          <div class="yan">
+            <p>Makine yok, bekleme yok. Tek işin soğuk tutmak.</p>
+            <a class="dugme" href="#cesitler">Çeşidini seç</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cesitler" id="cesitler">
+      <h2>Hangisi senin?</h2>
+      <div class="raf" role="radiogroup" aria-label="Çeşit"></div>
+      <div class="secim">
+        <div class="secim-metin" aria-live="polite">
+          <h3 data-ad></h3>
+          <p data-aciklama></p>
+        </div>
+        <div class="secim-al">
+          <p class="fiyat"><span data-fiyat></span> <small>355 ml kutu</small></p>
+          <div class="al-satir">
+            <div class="sayac" role="group" aria-label="Adet">
+              <button type="button" data-adet-degis="-1" aria-label="Azalt">−</button>
+              <output data-secili-adet>1</output>
+              <button type="button" data-adet-degis="1" aria-label="Artır">+</button>
+            </div>
+            <button class="dugme" type="button" data-ekle>Sepete ekle</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="icim">
+      <h2>Üç yolu var.</h2>
+      <dl>
+        <div><dt>Kutudan</dt><dd>En kısa yol. İyice soğut, hafifçe çevir, aç.</dd></div>
+        <div><dt>Buzla</dt><dd>Bardağı ağzına kadar buzla doldur. Bitter buna iyi dayanır.</dd></div>
+        <div><dt>Sütle</dt><dd>Önce süt, üstüne kahve. Vanilya ile dene.</dd></div>
+      </dl>
+    </section>
+  </main>
+
+  <footer>
+    <p class="dev" aria-hidden="true">KUZEY</p>
+    <p>KUZEY hayali bir markadır. Bu sayfa tanıtım amaçlıdır, satış yapılmaz.</p>
+  </footer>
+
+  <dialog class="sepet" aria-labelledby="sepet-baslik">
+    <div class="sepet-ic">
+      <div class="sepet-ust">
+        <h2 id="sepet-baslik">Sepet</h2>
+        <button type="button" data-kapat>Kapat</button>
+      </div>
+      <ul data-liste></ul>
+      <div class="bos" data-bos>
+        <p>Sepetin boş.</p>
+        <button class="dugme" type="button" data-cesitlere>Çeşitlere bak</button>
+      </div>
+      <div class="toplam" data-toplam-alan>
+        <p><span>Toplam</span> <strong data-toplam></strong></p>
+        <small>Bu bir tanıtım sitesi, ödeme adımı yok.</small>
+      </div>
+    </div>
+  </dialog>
+  <p class="bildirim" role="status"></p>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>KUZEY • Soğuk Kahve</title>
+
+    <script type="module" crossorigin src="./assets/index-Bu0W1P4w.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BAo9zBcT.css">
+  </head>
+  <body>
+    <div class="stage">
+      <header>
+        <a class="brand" href="#" aria-label="Kuzey anasayfa"
+          ><svg viewBox="0 0 80 44" fill="currentColor">
+            <path
+              fill-rule="evenodd"
+              d="M0 43 40 0 55 17 60 12 80 43ZM7 38 40 6 56 25 61 19 70 34 55 24 40 37 44 23 34 27 40 15Z"
+            /></svg
+          >KUZEY</a
+        >
+        <button id="open">Sepetim <span id="count">0</span></button>
+      </header>
+      <main>
+        <section class="intro">
+          <div class="size">COLD BREW <i></i> 355 ML</div>
+          <h1>SOĞUK<br />KAHVE<span>.</span></h1>
+          <p>Yavaş demlendi.<br />Buz gibi hazır.</p>
+        </section>
+        <figure>
+          <video
+            src="./turn.mp4"
+            poster="./start.jpg"
+            muted
+            playsinline
+            preload="auto"
+            aria-label="Dönen KUZEY Original soğuk kahve kutusu"
+          ></video>
+          <figcaption>
+            <svg viewBox="0 0 24 24"><path d="M12 2v19m-7-7 7 7 7-7" /></svg>
+            Döndürmek için kaydır <output>0°</output>
+          </figcaption>
+        </figure>
+        <section class="shop">
+          <h2>Lezzetini seç</h2>
+          <div id="options"></div>
+          <p id="description" aria-live="polite"></p>
+          <button id="add">
+            Sepete ekle
+            <svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18" /></svg>
+          </button>
+        </section>
+      </main>
+      <div class="track"><div></div></div>
+    </div>
+    <dialog aria-labelledby="title">
+      <div class="line">
+        <h2 id="title">Sepetim</h2>
+        <button id="close" aria-label="Kapat">×</button>
+      </div>
+      <div id="items"></div>
+      <div class="line">Toplam <strong id="total"></strong></div>
+      <button id="back">Alışverişe devam et</button>
+    </dialog>
+
+  </body>
+</html>
