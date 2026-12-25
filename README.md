@@ -4,7 +4,9 @@ KUZEY adında olmayan bir soğuk kahve markası uydurdum. Claude Opus 5.6 ve Ast
 
 Promptların hepsi, ikisinin çıkardığı işler ve sonuçlar bu repoda.
 
-<!-- BAGLANTILAR -->
+Beş turun tamamı videoda: https://youtu.be/xXm8-B_iJIo
+
+Sonuçların ve promptların yazısı: https://poyrazavsever.substack.com/p/opus-56-ve-astra-63-testindeki-butun
 
 ## Sonuç
 
